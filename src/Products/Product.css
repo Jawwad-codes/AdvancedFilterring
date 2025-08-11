@@ -1,0 +1,82 @@
+/** @format */
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 20rem;
+  margin-top: 2rem;
+  z-index: -2;
+}
+
+.card {
+  margin: 20px;
+  border: 2px solid #ededed;
+  border-radius: 4px;
+  padding: 20px;
+  width: 250px;
+  height: auto;
+  cursor: pointer;
+
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img {
+  width: 13rem;
+  height: 130px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card-details {
+  padding: 1rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.card-reviews {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.rating-star {
+  color: #d5ab55;
+  margin-right: 2px;
+}
+
+.total-reviews {
+  font-size: 0.9rem;
+  margin-left: 8px;
+  color: #777;
+}
+
+.card-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price del {
+  color: #999;
+  margin-right: 5px;
+}
+
+.new-price {
+  font-weight: bold;
+  color: #222;
+}
+
+.bag-icon {
+  color: #535353;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
